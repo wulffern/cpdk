@@ -7,6 +7,8 @@ carsten@wulff.no
 # Why
 Collection of XSchem symbols
 
+[Rules for analog blocks](RULES.md): power down, matching, gates and layout.
+
 # How
 Manual
 
